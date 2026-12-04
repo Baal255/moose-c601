@@ -1,0 +1,9 @@
+ac1_id=AC3
+ac1_aim_us=2306
+ac2_id=AC5
+ac2_aim_us=694
+ac3_id=AC6
+ac3_aim_us=
+servo_min_us=644
+servo_max_us=2356
+servo_settle_ms=600

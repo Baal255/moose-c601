@@ -1,0 +1,11 @@
+created_wib,ac_id,node,source,target_setpoint,ack_state
+2026-10-30 14:40:05.090912,AC1,N01,fsm,19,sent_unverified
+2026-10-30 14:40:05.090912,AC2,N01,fsm,19,sent_unverified
+2026-10-30 14:40:05.090912,AC3,N02,fsm,19,sent_unverified
+2026-10-30 14:40:05.090912,AC4,N01,fsm,19,sent_unverified
+2026-10-30 14:40:05.090912,AC5,N02,fsm,19,sent_unverified
+2026-10-30 14:41:05.271288,AC1,N01,fsm,18,sent_unverified
+2026-10-30 14:41:05.271288,AC2,N01,fsm,18,sent_unverified
+2026-10-30 14:41:05.271288,AC3,N02,fsm,18,sent_unverified
+2026-10-30 14:41:05.271288,AC4,N01,fsm,18,sent_unverified
+2026-10-30 14:41:05.271288,AC5,N02,fsm,18,sent_unverified
