@@ -1,0 +1,25 @@
+{
+  "schema_version": "a03.temperature.v1",
+  "room_id": "room1",
+  "model_id": "temp__N01_1__N02_1__xgboost",
+  "input_points": [
+    "N01:1",
+    "N02:1"
+  ],
+  "estimate_status": "available",
+  "quality_status": "degraded",
+  "reason_codes": [
+    "FEATURES_OUTSIDE_TRAINING_RANGE"
+  ],
+  "validation_status": "measured_day_holdout",
+  "training_source": "real",
+  "window_end_epoch": 1792810800,
+  "estimated_temperature_c": {
+    "N01:0": 27.351308822631836,
+    "N02:0": 27.35000991821289
+  },
+  "target_points": [
+    "N01:0",
+    "N02:0"
+  ]
+}

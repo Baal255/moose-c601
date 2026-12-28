@@ -1,0 +1,106 @@
+[
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S01\\N01_synthetic.csv",
+    "sha256": "569d97a14fb084b97350e38c6de01e3961300f3c711bc5812f5cc3d445ecc113"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S01\\N02_synthetic.csv",
+    "sha256": "a24def17d7bfccf668868fe20cdb406070591c9b4657083cc243a92d55b6da08"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S02\\N01_synthetic.csv",
+    "sha256": "501c7419ad7f80dacac19497b9e7b81f7e84d022d304ce0787618f5274d0b741"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S02\\N02_synthetic.csv",
+    "sha256": "ebe5adbe2b1f06525152354168a691a6d6f2a17e56750af74455ba3af4e1120f"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S03\\N01_synthetic.csv",
+    "sha256": "f764c0fc6195f5e1a78d26ae476ae9842de41f8bc0644eb05e44d73cae941cd8"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S03\\N02_synthetic.csv",
+    "sha256": "8426270b51db6ec9c48e92278105b0639de60d8f4e7ef008c1805730650b7272"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S04\\N01_synthetic.csv",
+    "sha256": "9a50bbb7f32c342bb259ea2229fba41a97a67360831a23bf76afae6517ba2e5b"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S04\\N02_synthetic.csv",
+    "sha256": "87abdeaba60a3b597fd9d015352ff2ec678fbf6ea24971ada9b15447ce8685a1"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S05\\N01_synthetic.csv",
+    "sha256": "79a250a2ba3ccea849089402b8aa38f398ce0acf846b1c2015bcd50dfbf566a2"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S05\\N02_synthetic.csv",
+    "sha256": "076620f79dd2b4bf87230fbc0907bba4933528e2d16bd9dc49740ccdb9450ad4"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S06\\N01_synthetic.csv",
+    "sha256": "7bf6494f1897ec05de3697f8aaddda39a834def4df9c279ebb92ee52f004721d"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S06\\N02_synthetic.csv",
+    "sha256": "61dfc33f3e4d669a744da645ade44f0088b51678d29d1ceb1d14c6af6bbb8d96"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S07\\N01_synthetic.csv",
+    "sha256": "8c33416410c1279f17f5051c2a524508353a385f15bfd802c91c28ee8d2ccc08"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S07\\N02_synthetic.csv",
+    "sha256": "6722967e87b19ca5a64de5f40875d0586cdb658e7610d5ae9766067b8004678d"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S08\\N01_synthetic.csv",
+    "sha256": "1eeb2d66a5d3c47d292f59b1aac1e6205af5a933838150ded2708200f8f3c4a9"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S08\\N02_synthetic.csv",
+    "sha256": "3381c3bdba90ffa502c28ec606d8b3862c01e13a6b70e938aaad2cb2c9e29d7f"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S09\\N01_synthetic.csv",
+    "sha256": "53b259a8b653e6f3a16d37f70804060daa5e064b3d8d005365cff00bdf9700da"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S09\\N02_synthetic.csv",
+    "sha256": "7b9a092cc4ca0a6b00722af2f9ae9ca5811a7d245eda83d151510f0d812e0e78"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S10\\N01_synthetic.csv",
+    "sha256": "c08578a02ae57628036c70324ebdf602716d66a367bd2857a2299b955d9fdb68"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S10\\N02_synthetic.csv",
+    "sha256": "c0da8f6a8ec420ec010d3b45b6cb53bb8085d603d343a9810d27c2fb48263760"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S11\\N01_synthetic.csv",
+    "sha256": "ba0d6fad6736ece67924a435ee3bbb7ced89e7bc30edb3c142d36a0aa60029e1"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S11\\N02_synthetic.csv",
+    "sha256": "a0ffed01ca83bb94b6afd818e2248e2835e32f55570a4aedf308f005574d0a22"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S12\\N01_synthetic.csv",
+    "sha256": "77c09e598a044a7541cfbfbff973c39b4be2b46ba8df7da4459a35ad7fcfd2a9"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\scenarios\\S12\\N02_synthetic.csv",
+    "sha256": "cf4cf0f6db4baa0c86930d6c9f6c582fec472d6ea59fa5b93de8faea0564712a"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\reference\\N01_observed.csv",
+    "sha256": "33198b1277e2530cfc0c89356e050d5cc0ba46cb390808fe56becff79793c2b6"
+  },
+  {
+    "path_relative_to_capstone": "Data_Sintetis\\2026-10-28_MQ_v1\\reference\\N02_observed.csv",
+    "sha256": "0c39dd1fb5704141840c7a499b42152b1b7a23f82418b9b1de771c0352ce80da"
+  }
+]

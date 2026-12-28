@@ -1,0 +1,19 @@
+{
+  "schema_version": "a03.occupancy.v1",
+  "room_id": "room1",
+  "model_id": "occ__N01_0__xgboost",
+  "input_points": [
+    "N01:0"
+  ],
+  "estimate_status": "available",
+  "quality_status": "degraded",
+  "reason_codes": [
+    "FEATURES_OUTSIDE_TRAINING_RANGE"
+  ],
+  "validation_status": "simulation_only",
+  "training_source": "synthetic",
+  "window_end_epoch": 1792810800,
+  "occupancy_level": "high",
+  "physical_people_count": null,
+  "occupancy_class_definition": "assumed_relative: low<1/3; medium<2/3; high>=2/3"
+}

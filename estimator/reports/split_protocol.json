@@ -1,0 +1,39 @@
+{
+  "train_days_wib": [
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-23",
+    "2026-10-25"
+  ],
+  "validation_days_wib": [
+    "2026-10-22"
+  ],
+  "test_days_wib": [
+    "2026-10-24",
+    "2026-10-26"
+  ],
+  "occupancy_train_scenarios": [
+    "S01",
+    "S02",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "occupancy_validation_scenarios": [
+    "S03",
+    "S07",
+    "S08"
+  ],
+  "occupancy_test_scenarios": [
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "temperature_source": "real measurements only, all 4 SHT valid histories, 5-minute nonoverlap endpoints",
+  "window": "(end-300s,end], 10 samples, 30s cadence, no gap interpolation",
+  "protocol": "blocked calendar days/events; not a forward-only time forecast",
+  "simulator_environment_fit_uses_full_period": true,
+  "occupancy_test_interpretation": "conditional scenario/day stress test, not independent physical validation"
+}
